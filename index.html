@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soumitro Sarkar, Software Engineer and Backend Developer</title>
+<meta name="description" content="Soumitro Sarkar is a software engineer in Dhaka building reliable, secure backend systems with Java and Spring Boot.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soumitro Sarkar, Software Engineer and Backend Developer">
+<meta property="og:description" content="Soumitro Sarkar is a software engineer in Dhaka building reliable, secure backend systems with Java and Spring Boot.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230066cc'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="p" id="top">
+<nav aria-label="Main"><b><a href="#top" style="color:inherit">Soumitro Sarkar</a></b><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#contact">Contact</a></div></nav>
+
+<main>
+<header class="hero"><div class="w">
+<img class="ph" src="assets/profile.jpg" alt="Portrait of Soumitro Sarkar" width="148" height="148">
+<span class="chip"><i class="dot"></i>Software Engineer Intern at Pridesys IT Ltd · Dhaka</span>
+<h1 class="h1">Software engineer.<br><span style="color:#6e6e73">Backend developer.</span></h1>
+<p class="lead">I’m Soumitro Sarkar, a software engineer who builds reliable, secure backend systems: APIs, real-time features and containerized services.</p>
+<div class="cta"><a class="bt" href="#contact">Get in touch</a><a class="bt o" href="#projects">See my work ›</a></div>
+</div></header>
+
+
+<section class="ab" id="about"><div class="w">
+<p class="eb">About</p>
+<h2 class="h2" style="margin-top:16px">Layered backends. Secure by default.</h2>
+<p class="lead">I graduated in 2025 with a BSc in Computer Science and Engineering from United International University. I build Spring Boot backends with secure authentication, messaging and caching, and I’m looking for a software engineer or backend developer role in Dhaka. Right now I’m a software engineer intern at Pridesys IT Ltd, working on a leave-management system.</p>
+</div></section>
+
+<section class="dk" id="projects"><div class="w">
+<p class="eb">Featured project</p>
+<h2 class="h2" style="margin-top:8px">CineBook.</h2>
+<p class="lead" style="margin-top:8px;max-width:760px">A movie ticket booking platform built to handle many people booking at once.</p>
+<div class="fl"><svg viewBox="0 52 1000 180" role="img" aria-label="CineBook request flow: client, rate limiter, Redis seat lock, RabbitMQ queue, PostgreSQL database, with live seat updates sent back to the client over WebSocket">
+<path class="ln2" d="M160 110H225M365 110H430M570 110H635M775 110H840"></path>
+<path class="ln2" d="M910 152V196H90V152"></path>
+<rect class="nd" x="20" y="68" width="140" height="84" rx="20"></rect><text class="nt" x="90" y="104">Client</text><text class="nc" x="90" y="128">Picks a seat</text>
+<rect class="nd d2" x="225" y="68" width="140" height="84" rx="20"></rect><text class="nt" x="295" y="104">Rate limit</text><text class="nc" x="295" y="128">Bucket4j</text>
+<rect class="nd d3" x="430" y="68" width="140" height="84" rx="20"></rect><text class="nt" x="500" y="104">Seat lock</text><text class="nc" x="500" y="128">Redis with TTL</text>
+<rect class="nd d4" x="635" y="68" width="140" height="84" rx="20"></rect><text class="nt" x="705" y="104">Queue</text><text class="nc" x="705" y="128">RabbitMQ</text>
+<rect class="nd d5" x="840" y="68" width="140" height="84" rx="20"></rect><text class="nt" x="910" y="104">Database</text><text class="nc" x="910" y="128">PostgreSQL</text>
+<text class="nc" x="500" y="222">Live seat map pushed back over WebSocket and STOMP</text>
+</svg></div>
+<ol class="flm" aria-label="CineBook request flow">
+<li><b>Client</b><span>Picks a seat</span></li>
+<li><b>Rate limit</b><span>Bucket4j</span></li>
+<li><b>Seat lock</b><span>Redis with TTL</span></li>
+<li><b>Queue</b><span>RabbitMQ</span></li>
+<li><b>Database</b><span>PostgreSQL</span></li>
+</ol>
+<p class="flm-note">Live seat map pushed back over WebSocket and STOMP</p>
+<div class="bg">
+<div class="bx"><h3>No double bookings.</h3><p>Redis distributed seat locks with a TTL, so two people can’t book the same seat.</p></div>
+<div class="bx"><h3>Built to stay up.</h3><p>Bucket4j rate limiting and Resilience4j circuit breakers protect the system under load.</p></div>
+<div class="bx"><h3>Live seat maps.</h3><p>Real-time updates over WebSocket and STOMP, with async work handled through RabbitMQ.</p></div>
+<div class="bx"><h3>One command to run.</h3><p>The whole stack runs locally with Docker Compose.</p></div>
+</div>
+<div class="tg"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Redis</span><span>RabbitMQ</span><span>Docker</span></div>
+<p style="margin-top:16px;font-size:15px"><a href="https://github.com/SarkarSoumitro/Cinebook" style="color:#2997ff">View code ›</a></p>
+</div></section>
+
+<section class="pj"><div class="w">
+<p class="eb">More projects</p>
+<h2 class="h2" style="margin-top:16px">Five more, built the same way.</h2>
+<div class="pg">
+<div class="cd"><h3>Auth Service</h3><p>Standalone access and refresh token backend with role-based access, HttpOnly cookie delivery, a custom UserDetailsService, centralized exception handling and token revocation.</p><div class="t2"><span>Spring Security</span><span>JWT</span><span>RBAC</span><span>MySQL</span></div><a href="https://github.com/SarkarSoumitro/auth-app">View code ›</a></div>
+<div class="cd"><h3>Leave Management System</h3><p>Internship project with Employee, Manager and Admin roles, JWT login with role-based access and revocation on logout. The full stack runs on Docker Compose, with images on Docker Hub.</p><div class="t2"><span>Spring Boot</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Docker</span></div><a href="https://github.com/SarkarSoumitro/Employee_Leave_Management">View code ›</a></div>
+<div class="cd"><h3>User, Product and Cart Services</h3><p>Team project with three microservices, each with its own database and Dockerfile, plus a frontend. Being deployed across two AWS EC2 servers.</p><div class="t2"><span>Microservices</span><span>Docker</span><span>AWS EC2</span></div><a href="https://github.com/SaiedAlMasud/micro-service">View code ›</a></div>
+<div class="cd"><h3>Task Management API</h3><p>RESTful CRUD API with Jakarta Validation, global exception handling through @ControllerAdvice, and unit tests with JUnit 5 and Mockito.</p><div class="t2"><span>Spring Data JPA</span><span>H2</span><span>JUnit 5</span><span>Mockito</span></div><a href="https://github.com/SarkarSoumitro/Task_app_with_spring">View code ›</a></div>
+<div class="cd"><h3>Blog REST API</h3><p>Blogging platform on PostgreSQL with JWT authentication, draft and published states, many-to-many categories and tags, and Elasticsearch search and filtering.</p><div class="t2"><span>Spring Boot</span><span>JWT</span><span>PostgreSQL</span><span>Elasticsearch</span></div><a href="https://github.com/SarkarSoumitro/Blog-app-backend">View code ›</a></div>
+</div></div></section>
+
+<section class="sk" id="skills"><div class="w">
+<p class="eb">Skills</p>
+<h2 class="h2" style="margin-top:16px">The stack I work in.</h2>
+<div class="sr"><h3>Languages</h3><p>Java, C, C++, Data Structures and Algorithms, OOP</p></div>
+<div class="sr"><h3>Backend</h3><p>Spring Boot, Spring Security, Spring Data JPA, REST API, WebSocket, RabbitMQ, JWT, RBAC</p></div>
+<div class="sr"><h3>Databases</h3><p>SQL, MySQL, PostgreSQL, H2, Redis, Elasticsearch, Flyway</p></div>
+<div class="sr"><h3>Testing</h3><p>JUnit 5, Mockito, Postman</p></div>
+<div class="sr"><h3>Tools</h3><p>Git, GitHub, Docker, Docker Compose, DBeaver, IntelliJ IDEA, VS Code</p></div>
+</div></section>
+
+<section class="tl" id="experience"><div class="w">
+<p class="eb">Experience and education</p>
+<h2 class="h2" style="margin-top:16px">Where I’ve worked and studied.</h2>
+<div class="sr"><h3>Oct 2026 to now</h3><p>Software Engineer Intern · Pridesys IT Ltd<small>Built a Leave Management System with Spring Boot and React and TypeScript for Employee, Manager and Admin roles. Added JWT authentication with role-based access and token revocation on logout, and containerized the full stack with Docker Compose, with images published to Docker Hub.</small></p></div>
+<div class="sr"><h3>2021 to 2025</h3><p>BSc in Computer Science and Engineering<small>United International University, Dhaka. CGPA 3.37 / 4.00</small></p></div>
+<div class="sr"><h3>2020</h3><p>H.S.C.<small>Government Rajendra College, Faridpur. GPA 5.00 / 5.00</small></p></div>
+<div class="sr"><h3>2018</h3><p>S.S.C.<small>Kanaipur High School, Faridpur. GPA 5.00 / 5.00</small></p></div>
+</div></section>
+
+<section class="rs" id="research"><div class="w">
+<p class="eb">Research</p>
+<h2 class="h2" style="margin-top:16px">Published and award-winning work.</h2>
+<p class="eb" style="margin-top:20px">Swipe or use the arrows to see more.</p>
+</div>
+<div class="hs" id="slider" tabindex="0" role="region" aria-label="Research and awards">
+<article class="rc bl"><p class="k">Final year design project</p><h3>RiceResQ</h3><p>Rice disease detection and AI-based pesticide recommendation. Uses digital image processing and machine learning to identify common rice diseases and suggest disease-specific pesticides.</p><div class="n" style="font-size:40px">Champion</div><p class="nl">Fall 2024 · Final Year Design Project I</p></article>
+<article class="rc"><p class="k">IEEE Xplore · Paper</p><h3>Deep Learning-Based Recognition of Recaptured Images for Digital Media Authentication</h3><p>A public dataset of 1,088 images, half originals and half screen recaptures, used to compare InceptionV3, DenseNet201 and Xception on RGB and Canny edge inputs.</p><div class="n">99.12%</div><p class="nl">Top accuracy, DenseNet201 on RGB</p><a href="https://ieeexplore.ieee.org/abstract/document/11491836">Read on IEEE Xplore ›</a></article>
+<article class="rc dk2"><p class="k">IEEE Xplore · Paper</p><h3>A Reproducible Benchmark for Prompt Injection Vulnerability Assessment in Small-To-Medium Language Models</h3><p>A reproducible, automated benchmark running 225 adversarial prompts against ten Ollama-hosted models, scored by a hybrid dual-judge method with statistical controls.</p><div class="n">65.2%</div><p class="nl">Mean attack success rate across 2,250 interactions</p><a href="https://ieeexplore.ieee.org/abstract/document/11490549">Read on IEEE Xplore ›</a></article>
+<article class="rc"><p class="k">IEEE Xplore · Paper</p><h3>Predictive Assessment and Social-Cost Estimation of Methane Emissions in Bio-Slurry Amended Systems</h3><p>A stacking ensemble of Random Forest, LightGBM, XGBoost and CatBoost predicts CH4 emissions in maize and Napier grass with bio-slurry, explained with SHAP.</p><div class="n">R² 0.66</div><p class="nl">Stacked regression, 5-fold GroupKFold validation</p><a href="https://ieeexplore.ieee.org/abstract/document/11367519">Read on IEEE Xplore ›</a></article>
+</div>
+<div class="w nv" hidden><button class="nb" type="button" id="prev" aria-label="Previous" aria-controls="slider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"></path></svg></button><button class="nb" type="button" id="next" aria-label="Next" aria-controls="slider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"></path></svg></button></div></section>
+
+</main>
+
+<footer class="ct" id="contact"><div class="w">
+<p class="eb" style="color:#a1a1a6">Contact</p>
+<h2 class="h2" style="margin-top:16px">Let’s build something reliable.</h2>
+<p class="lead">Hiring a software engineer or backend developer? I’d like to hear from you.</p>
+<a class="em" href="mailto:soumitrosarkar78@gmail.com">soumitrosarkar78@gmail.com</a>
+<div class="ln"><a href="https://github.com/SarkarSoumitro">GitHub</a><a href="https://linkedin.com/in/soumitro-sarkar-4a062334a">LinkedIn</a></div>
+<p class="ft">Soumitro Sarkar · Dhaka, Bangladesh</p>
+</div></footer>
+</div>
+</body>
+</html>
